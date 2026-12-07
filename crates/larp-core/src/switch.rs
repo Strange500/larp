@@ -127,6 +127,8 @@ mod tests {
         assert!(!on(None), "unset");
         assert!(!on(Some("0")), "\"0\", the documented off");
         assert!(!on(Some("")), "empty");
+        assert!(!on(Some(" No ")), "no disables the switch");
+        assert!(on(Some(" YeS ")), "yes enables the switch");
         assert!(on(Some("1")), "\"1\"");
         assert!(on(Some("garbage")), "an unknown word reads as on");
     }
