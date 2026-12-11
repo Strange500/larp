@@ -17,6 +17,7 @@ body:
       options:
         - Windows (NVIDIA) [Stable]
         - Windows (AMD Radeon) [Test]
+        - Windows (Intel Arc) [Test]
         - Linux / SteamOS / Proton
         - Built from source
     validations:
@@ -88,7 +89,7 @@ body:
     attributes:
       label: Pre-Submission Checklist
       options:
-        - label: I tested on the latest release for my channel (NVIDIA Stable / AMD Test / Linux-Proton).
+        - label: I tested on the latest release for my channel (NVIDIA Stable / AMD Test / Intel Arc Test / Linux-Proton).
           required: true
         - label: I searched open issues and confirmed this is not a duplicate.
           required: true
